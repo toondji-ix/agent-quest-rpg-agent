@@ -1,0 +1,19 @@
+[project]
+name = "agent-quest"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "morebymafe", email = "mafeolatunji17@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "strands-agents[ollama]>=1.68.0",
+]
+
+[project.scripts]
+agent-quest = "agent_quest:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
